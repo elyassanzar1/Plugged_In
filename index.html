@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kennedy Fried Chicken and Pizza Halal — 587 Fayette St, Perth Amboy, NJ. Halal fried chicken, pizza, wings, gyros, burgers, cheesesteaks & more. Order online or call (732) 324-3455." />
+  <meta name="theme-color" content="#0c0c0e" />
+  <title>Kennedy Halal Eats — Fried Chicken & Pizza · Perth Amboy, NJ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Pacifico&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="brand" aria-label="Kennedy Halal Eats home">
+        <span class="brand-flames" aria-hidden="true">🔥</span>
+        <span class="brand-text">
+          <span class="brand-name">KENNEDY</span>
+          <span class="brand-sub">Halal Eats</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="tel:+17323243455" class="btn btn-primary btn-sm">Order now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <span class="pill">🟢 Open today · 10:00 AM – late · Halal</span>
+        <h1 class="hero-title">
+          <span class="line-1">FRIED CHICKEN</span>
+          <span class="line-amp">&amp;</span>
+          <span class="line-2">PIZZA</span>
+        </h1>
+        <p class="hero-lead">
+          Perth Amboy's go-to spot for crispy halal fried chicken, fire wings,
+          fresh pizza, gyros, cheesesteaks and the famous <strong>Fat B</strong>.
+          Cooked fresh, served fast.
+        </p>
+        <div class="hero-actions">
+          <a href="#order" class="btn btn-primary btn-lg">Order online</a>
+          <a href="#menu" class="btn btn-outline btn-lg">View full menu</a>
+        </div>
+        <p class="hero-meta">587 Fayette St, Perth Amboy, NJ · <a href="tel:+17323243455">(732) 324-3455</a></p>
+      </div>
+    </section>
+
+    <!-- ============ POPULAR ============ -->
+    <section class="section" id="popular">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Crowd favorites</span>
+          <h2>The ones everybody orders</h2>
+        </div>
+        <div class="popular-grid">
+          <article class="pop-card">
+            <div class="pop-media"><img src="assets/img/fatb.jpg" alt="The Fat B loaded sandwich with fries" loading="lazy" /></div>
+            <div class="pop-body">
+              <span class="tag tag-hot">Most popular</span>
+              <h3>The Fat B</h3>
+              <p>Cheesesteak, crispy chicken, mozz sticks, onion rings &amp; fries — all in one.</p>
+              <span class="pop-price">$10.99</span>
+            </div>
+          </article>
+          <article class="pop-card">
+            <div class="pop-media"><img src="assets/img/chicken-sand.jpg" alt="Zinger spicy crispy chicken sandwich" loading="lazy" /></div>
+            <div class="pop-body">
+              <span class="tag">Famous</span>
+              <h3>Zinger Spicy Sandwich</h3>
+              <p>Crispy spicy chicken fillet with fries &amp; a drink. A neighborhood legend.</p>
+              <span class="pop-price">$11.99</span>
+            </div>
+          </article>
+          <article class="pop-card">
+            <div class="pop-media"><img src="assets/img/wings.jpg" alt="Buffalo wings" loading="lazy" /></div>
+            <div class="pop-body">
+              <span class="tag">Fan fave</span>
+              <h3>Buffalo Wings</h3>
+              <p>Saucy or dry-rub hot wings, fried to order. From 6 pieces up to 21.</p>
+              <span class="pop-price">from $7.99</span>
+            </div>
+          </article>
+          <article class="pop-card">
+            <div class="pop-media"><img src="assets/img/pizza.jpg" alt="Fresh halal pizza" loading="lazy" /></div>
+            <div class="pop-body">
+              <span class="tag">Halal</span>
+              <h3>Fresh Pizza</h3>
+              <p>Cheese, pepperoni, chicken, buffalo chicken, cheesesteak &amp; veggie lover.</p>
+              <span class="pop-price">slices from $1.87</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section section-menu" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">The full menu</span>
+          <h2>Everything we cook</h2>
+          <p>100% Halal. Prices may change in-store — call to confirm large orders.</p>
+        </div>
+
+        <!-- category tabs -->
+        <div class="menu-tabs" id="menuTabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab is-active" data-filter="all">All</button>
+          <button class="menu-tab" data-filter="chicken">Fried Chicken</button>
+          <button class="menu-tab" data-filter="wings">Wings</button>
+          <button class="menu-tab" data-filter="sandwiches">Sandwiches</button>
+          <button class="menu-tab" data-filter="burgers">Burgers</button>
+          <button class="menu-tab" data-filter="platters">Platters &amp; Gyros</button>
+          <button class="menu-tab" data-filter="pizza">Pizza</button>
+          <button class="menu-tab" data-filter="seafood">Seafood</button>
+          <button class="menu-tab" data-filter="sides">Sides</button>
+          <button class="menu-tab" data-filter="drinks">Drinks &amp; Dessert</button>
+        </div>
+
+        <div class="menu-groups">
+          <!-- FRIED CHICKEN -->
+          <div class="menu-group" data-cat="chicken">
+            <div class="menu-banner"><img src="assets/img/fried-chicken.jpg" alt="Crispy fried chicken" loading="lazy" /><span>Fried Chicken</span></div>
+            <h3 class="menu-cat">Crispy Fried Chicken — Combo Meals</h3>
+            <p class="menu-note">All combos come with fries &amp; a drink. Sub curly fries, sweet potato fries, wedges, mac &amp; cheese, or rice &amp; salad +$0.99.</p>
+            <ul class="menu-list">
+              <li><span class="mi-name">2 pcs combo</span><span class="mi-dots"></span><span class="mi-price">9.99</span></li>
+              <li><span class="mi-name">3 pcs combo</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">4 pcs combo</span><span class="mi-dots"></span><span class="mi-price">11.99</span></li>
+              <li><span class="mi-name">5 pcs combo</span><span class="mi-dots"></span><span class="mi-price">12.99</span></li>
+              <li><span class="mi-name">10 pcs · large fries · 2L drink</span><span class="mi-dots"></span><span class="mi-price">24.99</span></li>
+              <li><span class="mi-name">15 pcs · large fries · 2L drink</span><span class="mi-dots"></span><span class="mi-price">29.99</span></li>
+              <li><span class="mi-name">20 pcs · large fries · 2L drink</span><span class="mi-dots"></span><span class="mi-price">37.99</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Chicken Tenders <small>w/ fries &amp; drink</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">3 pcs tenders</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">5 pcs tenders</span><span class="mi-dots"></span><span class="mi-price">13.99</span></li>
+              <li><span class="mi-name">6 pcs tenders</span><span class="mi-dots"></span><span class="mi-price">14.50</span></li>
+              <li><span class="mi-name">9 pcs tenders</span><span class="mi-dots"></span><span class="mi-price">16.99</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Chicken Nuggets <small>w/ fries &amp; drink</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">6 pcs nuggets</span><span class="mi-dots"></span><span class="mi-price">8.99</span></li>
+              <li><span class="mi-name">9 pcs nuggets</span><span class="mi-dots"></span><span class="mi-price">9.41</span></li>
+              <li><span class="mi-name">15 pcs nuggets</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">20 pcs nuggets</span><span class="mi-dots"></span><span class="mi-price">14.99</span></li>
+              <li><span class="mi-name">30 pcs nuggets</span><span class="mi-dots"></span><span class="mi-price">19.99</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Combination Box <small>w/ salad, mashed potato &amp; rolls</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">3 pcs mixed · 1 salad · 1 mash · 2 rolls</span><span class="mi-dots"></span><span class="mi-price">9.99</span></li>
+              <li><span class="mi-name">5 pcs mixed · 1 salad · 1 mash · 2 rolls</span><span class="mi-dots"></span><span class="mi-price">12.99</span></li>
+              <li><span class="mi-name">8 pcs mixed · 1 salad · 1 mash · 4 rolls</span><span class="mi-dots"></span><span class="mi-price">16.99</span></li>
+              <li><span class="mi-name">12 pcs mixed · 2 salad · 2 mash · 6 rolls</span><span class="mi-dots"></span><span class="mi-price">23.99</span></li>
+              <li><span class="mi-name">15 pcs mixed · 3 salad · 3 mash · 8 rolls</span><span class="mi-dots"></span><span class="mi-price">28.99</span></li>
+              <li><span class="mi-name">21 pcs mixed · 3 salad · 4 mash · 10 rolls</span><span class="mi-dots"></span><span class="mi-price">36.99</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Assorted Pieces</h3>
+            <ul class="menu-list menu-list-compact">
+              <li><span class="mi-name">Leg</span><span class="mi-dots"></span><span class="mi-price">1.65</span></li>
+              <li><span class="mi-name">Wing</span><span class="mi-dots"></span><span class="mi-price">1.75</span></li>
+              <li><span class="mi-name">Breast</span><span class="mi-dots"></span><span class="mi-price">2.81</span></li>
+              <li><span class="mi-name">Thigh</span><span class="mi-dots"></span><span class="mi-price">2.81</span></li>
+              <li><span class="mi-name">Center breast</span><span class="mi-dots"></span><span class="mi-price">2.99</span></li>
+            </ul>
+          </div>
+
+          <!-- WINGS -->
+          <div class="menu-group" data-cat="wings">
+            <div class="menu-banner"><img src="assets/img/wings.jpg" alt="Buffalo wings" loading="lazy" /><span>Wings</span></div>
+            <h3 class="menu-cat">Wings</h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">4 wings <small>· w/ fries &amp; drink 10.99</small></span><span class="mi-dots"></span><span class="mi-price">5.99</span></li>
+              <li><span class="mi-name">6 wings <small>· w/ fries &amp; drink 12.99</small></span><span class="mi-dots"></span><span class="mi-price">8.99</span></li>
+              <li><span class="mi-name">9 wings <small>· w/ fries &amp; drink 15.99</small></span><span class="mi-dots"></span><span class="mi-price">13.99</span></li>
+              <li><span class="mi-name">12 wings</span><span class="mi-dots"></span><span class="mi-price">17.99</span></li>
+              <li><span class="mi-name">15 wings</span><span class="mi-dots"></span><span class="mi-price">20.99</span></li>
+              <li><span class="mi-name">20 wings</span><span class="mi-dots"></span><span class="mi-price">26.99</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Buffalo &amp; Hot Wings <small>saucy or dry-rub</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">6 pcs <small>· w/ fries &amp; drink 10.99</small></span><span class="mi-dots"></span><span class="mi-price">7.99</span></li>
+              <li><span class="mi-name">9 pcs <small>· w/ fries &amp; drink 13.99</small></span><span class="mi-dots"></span><span class="mi-price">12.99</span></li>
+              <li><span class="mi-name">12 pcs <small>· w/ fries 15.99</small></span><span class="mi-dots"></span><span class="mi-price">14.99</span></li>
+              <li><span class="mi-name">15 pcs <small>· w/ fries 20.99</small></span><span class="mi-dots"></span><span class="mi-price">19.99</span></li>
+              <li><span class="mi-name">21 pcs <small>· w/ fries 29.99</small></span><span class="mi-dots"></span><span class="mi-price">28.99</span></li>
+            </ul>
+          </div>
+
+          <!-- SANDWICHES -->
+          <div class="menu-group" data-cat="sandwiches">
+            <div class="menu-banner"><img src="assets/img/cheesesteak.jpg" alt="Sub sandwich" loading="lazy" /><span>Sandwiches &amp; Subs</span></div>
+            <h3 class="menu-cat">Chicken &amp; Fish Sandwiches <small>w/ fries &amp; drink · Halal</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">Crispy chicken sandwich</span><span class="mi-dots"></span><span class="mi-price">9.99</span></li>
+              <li><span class="mi-name">Zinger spicy chicken sandwich <small>· famous</small></span><span class="mi-dots"></span><span class="mi-price">11.99</span></li>
+              <li><span class="mi-name">Grilled chicken sandwich</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Fish sandwich</span><span class="mi-dots"></span><span class="mi-price">9.99</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Cheesesteaks &amp; Subs <small>w/ fries &amp; drink</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">Philly cheesesteak</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Chicken cheesesteak</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Italian cheesesteak <small>· fries inside</small></span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Italian chicken cheesesteak <small>· fries inside</small></span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Italian cheeseburger</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Italian chicken sandwich</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Chicken parmigiana</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Whiting fish sandwich</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Grilled chicken sub</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Fat Sandwiches</h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">The Fat B <small>· most popular · cheesesteak, crispy chicken, mozz sticks, onion rings, fries</small></span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Fat Bull <small>· cheesesteak, mozz sticks, onion rings, fries</small></span><span class="mi-dots"></span><span class="mi-price">9.99</span></li>
+              <li><span class="mi-name">Fat Boy <small>· cheeseburger, mozz sticks, onion rings, fries</small></span><span class="mi-dots"></span><span class="mi-price">9.99</span></li>
+              <li><span class="mi-name">Fat Kennedy <small>· lamb gyro, mozz sticks, onion rings, fries</small></span><span class="mi-dots"></span><span class="mi-price">9.99</span></li>
+              <li><span class="mi-name">Fat Tenders <small>· crispy tenders, mozz sticks, onion rings, fries</small></span><span class="mi-dots"></span><span class="mi-price">9.99</span></li>
+            </ul>
+          </div>
+
+          <!-- BURGERS -->
+          <div class="menu-group" data-cat="burgers">
+            <div class="menu-banner"><img src="assets/img/burger.jpg" alt="Cheeseburger" loading="lazy" /><span>Burgers</span></div>
+            <h3 class="menu-cat">Burgers <small>w/ fries &amp; drink · add bacon +$2</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">Cheeseburger</span><span class="mi-dots"></span><span class="mi-price">9.99</span></li>
+              <li><span class="mi-name">Double cheeseburger</span><span class="mi-dots"></span><span class="mi-price">12.99</span></li>
+              <li><span class="mi-name">Triple cheeseburger</span><span class="mi-dots"></span><span class="mi-price">14.99</span></li>
+              <li><span class="mi-name">Bacon cheeseburger</span><span class="mi-dots"></span><span class="mi-price">11.99</span></li>
+            </ul>
+          </div>
+
+          <!-- PLATTERS / GYROS / WRAPS / SALADS -->
+          <div class="menu-group" data-cat="platters">
+            <div class="menu-banner"><img src="assets/img/platter.jpg" alt="Halal platter over rice" loading="lazy" /><span>Platters &amp; Gyros</span></div>
+            <h3 class="menu-cat">Halal Platters <small>· over rice &amp; salad</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">Chicken platter</span><span class="mi-dots"></span><span class="mi-price">12.99</span></li>
+              <li><span class="mi-name">Lamb platter</span><span class="mi-dots"></span><span class="mi-price">12.99</span></li>
+              <li><span class="mi-name">Mixed (chicken &amp; lamb)</span><span class="mi-dots"></span><span class="mi-price">12.99</span></li>
+              <li><span class="mi-name">Falafel platter</span><span class="mi-dots"></span><span class="mi-price">12.99</span></li>
+            </ul>
+            <p class="menu-note">Sauces: white, red (spicy), barbecue, Zoya.</p>
+
+            <h3 class="menu-cat">Gyros <small>· on pita with fries &amp; drink</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">Chicken gyro</span><span class="mi-dots"></span><span class="mi-price">market</span></li>
+              <li><span class="mi-name">Lamb gyro</span><span class="mi-dots"></span><span class="mi-price">market</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Wraps <small>· w/ fries &amp; soda</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">Grilled chicken wrap</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Buffalo chicken wrap</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Crispy chicken wrap</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">Steak wrap</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Salads <small>· lettuce, tomato, onion, cucumber, carrots &amp; drink</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">Grilled chicken</span><span class="mi-dots"></span><span class="mi-price">11.99</span></li>
+              <li><span class="mi-name">Crispy chicken</span><span class="mi-dots"></span><span class="mi-price">11.99</span></li>
+              <li><span class="mi-name">Spicy crispy chicken</span><span class="mi-dots"></span><span class="mi-price">11.99</span></li>
+              <li><span class="mi-name">Buffalo grilled chicken</span><span class="mi-dots"></span><span class="mi-price">11.99</span></li>
+              <li><span class="mi-name">Lamb</span><span class="mi-dots"></span><span class="mi-price">11.99</span></li>
+              <li><span class="mi-name">Crispy shrimp</span><span class="mi-dots"></span><span class="mi-price">11.99</span></li>
+            </ul>
+          </div>
+
+          <!-- PIZZA -->
+          <div class="menu-group" data-cat="pizza">
+            <div class="menu-banner"><img src="assets/img/pizza.jpg" alt="Halal pizza" loading="lazy" /><span>Pizza</span></div>
+            <h3 class="menu-cat">Pizza <small>· Halal · (L) = large pie</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">Cheese slice</span><span class="mi-dots"></span><span class="mi-price">1.87</span></li>
+              <li><span class="mi-name">Pepperoni slice</span><span class="mi-dots"></span><span class="mi-price">3.50</span></li>
+              <li><span class="mi-name">Cheese pizza (L)</span><span class="mi-dots"></span><span class="mi-price">11.99</span></li>
+              <li><span class="mi-name">Chicken pizza (L)</span><span class="mi-dots"></span><span class="mi-price">15.99</span></li>
+              <li><span class="mi-name">Pepperoni pizza (L)</span><span class="mi-dots"></span><span class="mi-price">17.99</span></li>
+              <li><span class="mi-name">Veggie lover (L)</span><span class="mi-dots"></span><span class="mi-price">17.99</span></li>
+              <li><span class="mi-name">Buffalo chicken (L)</span><span class="mi-dots"></span><span class="mi-price">18.99</span></li>
+              <li><span class="mi-name">Cheesesteak pizza (L)</span><span class="mi-dots"></span><span class="mi-price">18.99</span></li>
+            </ul>
+            <p class="menu-note">Extra toppings $3 each: cheese, onions, peppers, mushrooms, olives, tomato.</p>
+          </div>
+
+          <!-- SEAFOOD -->
+          <div class="menu-group" data-cat="seafood">
+            <div class="menu-banner"><img src="assets/img/seafood.jpg" alt="Seafood platter" loading="lazy" /><span>Seafood</span></div>
+            <h3 class="menu-cat">Seafood — Whiting or Tilapia <small>w/ fries or rice &amp; drink</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">2 pcs fish</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">3 pcs fish</span><span class="mi-dots"></span><span class="mi-price">12.99</span></li>
+              <li><span class="mi-name">5 pcs fish</span><span class="mi-dots"></span><span class="mi-price">14.99</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Jumbo Shrimp <small>w/ fries &amp; drink</small></h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">6 pcs shrimp</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+              <li><span class="mi-name">9 pcs shrimp</span><span class="mi-dots"></span><span class="mi-price">12.99</span></li>
+              <li><span class="mi-name">Shrimp basket</span><span class="mi-dots"></span><span class="mi-price">10.99</span></li>
+            </ul>
+          </div>
+
+          <!-- SIDES -->
+          <div class="menu-group" data-cat="sides">
+            <div class="menu-banner"><img src="assets/img/fries.jpg" alt="Loaded fries" loading="lazy" /><span>Sides</span></div>
+            <h3 class="menu-cat">Sides</h3>
+            <ul class="menu-list">
+              <li><span class="mi-name">French fries <small>· S / M / L</small></span><span class="mi-dots"></span><span class="mi-price">2.99 / 5.99 / 8.99</span></li>
+              <li><span class="mi-name">Cheese fries <small>· S / L</small></span><span class="mi-dots"></span><span class="mi-price">3.99 / 9.99</span></li>
+              <li><span class="mi-name">Sweet potato or curly fries <small>· S / L</small></span><span class="mi-dots"></span><span class="mi-price">3.99 / 9.99</span></li>
+              <li><span class="mi-name">Potato wedges <small>· S / L</small></span><span class="mi-dots"></span><span class="mi-price">3.99 / 9.99</span></li>
+              <li><span class="mi-name">Onion rings <small>· S / L</small></span><span class="mi-dots"></span><span class="mi-price">3.99 / 9.99</span></li>
+              <li><span class="mi-name">Tostones <small>· S / L</small></span><span class="mi-dots"></span><span class="mi-price">3.99 / 9.99</span></li>
+              <li><span class="mi-name">Mozzarella sticks <small>· 6 / 9 pcs</small></span><span class="mi-dots"></span><span class="mi-price">6.99 / 9.99</span></li>
+              <li><span class="mi-name">Sweet corn nuggets <small>· S / L</small></span><span class="mi-dots"></span><span class="mi-price">6.99 / 12.99</span></li>
+              <li><span class="mi-name">Mac &amp; cheese or macaroni salad</span><span class="mi-dots"></span><span class="mi-price">2.99</span></li>
+              <li><span class="mi-name">Mashed potato or cole slaw</span><span class="mi-dots"></span><span class="mi-price">2.99</span></li>
+              <li><span class="mi-name">Beef pattie <small>· +cheese 3.99</small></span><span class="mi-dots"></span><span class="mi-price">2.99</span></li>
+              <li><span class="mi-name">Beef pattie, cheese &amp; pepperoni</span><span class="mi-dots"></span><span class="mi-price">4.50</span></li>
+            </ul>
+          </div>
+
+          <!-- DRINKS / DESSERT -->
+          <div class="menu-group" data-cat="drinks">
+            <div class="menu-banner"><img src="assets/img/drinks.jpg" alt="Cold drinks" loading="lazy" /><span>Drinks &amp; Dessert</span></div>
+            <h3 class="menu-cat">Drinks</h3>
+            <ul class="menu-list menu-list-compact">
+              <li><span class="mi-name">Water</span><span class="mi-dots"></span><span class="mi-price">1.27</span></li>
+              <li><span class="mi-name">Soda (can)</span><span class="mi-dots"></span><span class="mi-price">1.41</span></li>
+              <li><span class="mi-name">Soda (bottle)</span><span class="mi-dots"></span><span class="mi-price">2.30</span></li>
+              <li><span class="mi-name">Snapple</span><span class="mi-dots"></span><span class="mi-price">2.30</span></li>
+              <li><span class="mi-name">2 liter soda</span><span class="mi-dots"></span><span class="mi-price">4.50</span></li>
+            </ul>
+
+            <h3 class="menu-cat">Dessert</h3>
+            <ul class="menu-list menu-list-compact">
+              <li><span class="mi-name">Cheesecake</span><span class="mi-dots"></span><span class="mi-price">—</span></li>
+              <li><span class="mi-name">Chocolate fudge cake</span><span class="mi-dots"></span><span class="mi-price">—</span></li>
+              <li><span class="mi-name">Red velvet cake</span><span class="mi-dots"></span><span class="mi-price">—</span></li>
+              <li><span class="mi-name">Carrot cake</span><span class="mi-dots"></span><span class="mi-price">—</span></li>
+              <li><span class="mi-name">Banana pudding</span><span class="mi-dots"></span><span class="mi-price">—</span></li>
+              <li><span class="mi-name">Sweet potato pie</span><span class="mi-dots"></span><span class="mi-price">—</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ORDER ============ -->
+    <section class="section section-order" id="order">
+      <div class="container order-inner">
+        <div class="order-copy">
+          <span class="eyebrow">Hungry now?</span>
+          <h2>Order in a couple taps</h2>
+          <p>Get it delivered, or call ahead and pick it up hot. We deliver too.</p>
+        </div>
+        <div class="order-actions">
+          <a class="order-btn order-call" href="tel:+17323243455">
+            <span class="order-ic">📞</span>
+            <span><strong>Call to order</strong><em>(732) 324-3455</em></span>
+          </a>
+          <a class="order-btn order-ue" href="https://www.ubereats.com/store/kennedy-fried-chicken-&-pizza-halal-official-%7C-fayette-st/hYc6ZW5uQKK25GyLECjdWw" target="_blank" rel="noopener">
+            <span class="order-ic">🛵</span>
+            <span><strong>Uber Eats</strong><em>Delivery &amp; pickup</em></span>
+          </a>
+          <a class="order-btn order-dd" href="https://www.doordash.com/store/kennedy-fried-chicken-perth-amboy-1217923/" target="_blank" rel="noopener">
+            <span class="order-ic">🚗</span>
+            <span><strong>DoorDash</strong><em>Delivery &amp; pickup</em></span>
+          </a>
+          <a class="order-btn order-sl" href="https://www.seamless.com/menu/kennedy-fried-chicken-and-pizza-halal-587-fayette-st-perth-amboy/3123361" target="_blank" rel="noopener">
+            <span class="order-ic">🥡</span>
+            <span><strong>Seamless</strong><em>Delivery &amp; pickup</em></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">What people say</span>
+          <h2>Rated 4.1★ by the neighborhood</h2>
+        </div>
+        <div class="reviews-grid">
+          <figure class="review">
+            <div class="stars">★★★★★</div>
+            <blockquote>The spicy chicken sandwich is genuinely amazing — fully worth it. Crispy every single time.</blockquote>
+            <figcaption>— Google reviewer</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars">★★★★★</div>
+            <blockquote>Friendly, attentive staff and fast service. The fried chicken and double cheeseburger are the move.</blockquote>
+            <figcaption>— Google reviewer</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars">★★★★☆</div>
+            <blockquote>Great late-night spot. Halal, big portions, and the Fat B is unreal. My go-to in Perth Amboy.</blockquote>
+            <figcaption>— Google reviewer</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="section section-visit" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-info">
+          <span class="eyebrow">Find us</span>
+          <h2>Come through</h2>
+          <ul class="visit-list">
+            <li><span class="visit-ic">📍</span><a href="https://www.google.com/maps/search/?api=1&query=Kennedy+Fried+Chicken+587+Fayette+St+Perth+Amboy+NJ" target="_blank" rel="noopener">587 Fayette St, Perth Amboy, NJ 08861</a></li>
+            <li><span class="visit-ic">📞</span><a href="tel:+17323243455">(732) 324-3455</a></li>
+          </ul>
+          <div class="hours">
+            <h3>Hours</h3>
+            <dl>
+              <div><dt>Mon – Thu</dt><dd>10:00 AM – 12:00 AM</dd></div>
+              <div><dt>Fri – Sat</dt><dd>10:00 AM – 3:00 AM</dd></div>
+              <div><dt>Sunday</dt><dd>10:00 AM – 12:00 AM</dd></div>
+            </dl>
+          </div>
+          <a href="#order" class="btn btn-primary">Order now</a>
+        </div>
+        <div class="visit-map">
+          <iframe
+            title="Map to Kennedy Fried Chicken and Pizza Halal"
+            src="https://www.google.com/maps?q=587%20Fayette%20St%2C%20Perth%20Amboy%2C%20NJ%2008861&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-flames" aria-hidden="true">🔥</span>
+          <span class="brand-text">
+            <span class="brand-name">KENNEDY</span>
+            <span class="brand-sub">Halal Eats</span>
+          </span>
+        </a>
+        <p>Halal fried chicken &amp; pizza · Perth Amboy, NJ</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#menu">Menu</a>
+        <a href="#order">Order</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Kennedy Fried Chicken &amp; Pizza Halal · 587 Fayette St, Perth Amboy, NJ</p>
+      <p class="footer-made">100% Halal · Fresh &amp; fast</p>
+    </div>
+  </footer>
+
+  <a href="tel:+17323243455" class="fab-call" aria-label="Call to order">📞 Order</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
